@@ -43,41 +43,41 @@
         }
       }
     },
-    "goreleaser@2.20.3": {
-      "last_modified": "2026-12-08T14:15:20Z",
-      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#goreleaser",
+    "goreleaser@2.20.6": {
+      "last_modified": "2026-12-15T06:00:05Z",
+      "resolved": "github:NixOS/nixpkgs/082643466abda56ec087bdb1279e1e1777d9c5ca#goreleaser",
       "source": "devbox-search",
-      "version": "2.20.3",
+      "version": "2.20.6",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/dxhnac7syz0i6w4m53nh0a5rv1chfp2m-goreleaser-2.20.3",
+              "path": "/nix/store/f7damn6gna8vh8k1knw8nvp5g1i1i97j-goreleaser-2.20.6",
               "default": true
             }
           ],
-          "store_path": "/nix/store/dxhnac7syz0i6w4m53nh0a5rv1chfp2m-goreleaser-2.20.3"
+          "store_path": "/nix/store/f7damn6gna8vh8k1knw8nvp5g1i1i97j-goreleaser-2.20.6"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/w21bl4ishqv3xgk7j62pxn5ccd71awxb-goreleaser-2.20.3",
+              "path": "/nix/store/zcii2wv0nlngy5b4zc3fh3r3n38prsnr-goreleaser-2.20.6",
               "default": true
             }
           ],
-          "store_path": "/nix/store/w21bl4ishqv3xgk7j62pxn5ccd71awxb-goreleaser-2.20.3"
+          "store_path": "/nix/store/zcii2wv0nlngy5b4zc3fh3r3n38prsnr-goreleaser-2.20.6"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/6mk5v8mvzvqifsqm9z875qbm5nj1f5a3-goreleaser-2.20.3",
+              "path": "/nix/store/sb6di9a2hhys57g1inqx6nf84f73wv0g-goreleaser-2.20.6",
               "default": true
             }
           ],
-          "store_path": "/nix/store/6mk5v8mvzvqifsqm9z875qbm5nj1f5a3-goreleaser-2.20.3"
+          "store_path": "/nix/store/sb6di9a2hhys57g1inqx6nf84f73wv0g-goreleaser-2.20.6"
         }
       }
     }
